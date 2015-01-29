@@ -1,6 +1,6 @@
 **After successful installation is completed, your first tasks should be:**
 
-* First, please read this important article [Important notes before starting the application for the first time ]
+* First, please read this important article [Important notes before starting the application for the first time](https://github.com/salehram/mikrotik-proxy-logger/wiki/Important-notes-before-starting-the-application-for-the-first-time)
 * Prepare the user name and password of the SQL server to be used with the application, you need to supply a user name and password that has access to the SQL server and the desired database we want to create.
 * Create the database in the SQL server (if it was not created already).
 * Configure the application to connect to the database we created.
