@@ -10,7 +10,7 @@ Please check the below articles for information and help on how to setup and con
 VIDEO: How to install service and GUI on one system (STILL TO COME)  
 
 ### Post-Installation tasks  
-[Important notes before starting the application for the firs time]
+[Important notes before starting the application for the firs time](https://github.com/salehram/mikrotik-proxy-logger/wiki/Important-notes-before-starting-the-application-for-the-first-time)  
 [First tasks after installation]  
 [Standalone service configuration guide]  
 [Tips for better service troubleshooting]  
