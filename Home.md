@@ -4,7 +4,7 @@ Please check the below articles for information and help on how to setup and con
 
 ### Pre-Installation info  
 [Prerequisites](https://github.com/salehram/mikrotik-proxy-logger/wiki/Prerequisites)  
-[Notes on configuring SQL Server before connecting to it]
+[Notes on configuring SQL Server before connecting to it](https://github.com/salehram/mikrotik-proxy-logger/wiki/Notes-on-configuring-SQL-Server-before-connecting-to-it)  
 
 ### Installation guide
 VIDEO: How to install service and GUI on one system (STILL TO COME)  
