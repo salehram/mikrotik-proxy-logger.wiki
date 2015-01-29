@@ -2,5 +2,15 @@
 
 Please check the below articles for information and help on how to setup and configure Mikrotik Proxy Logger.
 
+### Pre-Installation info  
+[Prerequisites]  
+[Notes on configuring SQL Server before connecting to it]
 
+### Installation guide
+VIDEO: How to install service and GUI on one system (STILL TO COME)  
 
+### Post-Installation tasks  
+[Important notes before starting the application for the firs time]
+[First tasks after installation]  
+[Standalone service configuration guide]  
+[Tips for better service troubleshooting]  
