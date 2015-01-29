@@ -3,7 +3,7 @@
 Please check the below articles for information and help on how to setup and configure Mikrotik Proxy Logger.
 
 ### Pre-Installation info  
-[Prerequisites]  
+[Prerequisites](https://github.com/salehram/mikrotik-proxy-logger/wiki/Prerequisites)  
 [Notes on configuring SQL Server before connecting to it]
 
 ### Installation guide
