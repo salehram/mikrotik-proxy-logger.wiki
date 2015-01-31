@@ -10,5 +10,6 @@ To configure the database connection, please follow the below steps:**
     * The SQL database name, the default name should be “mtpldb“.
     * The user name who has access to the database server and the database itself.
     * The password of the user name.
+    * The IP address of the Mikrotik router which we will pull the accounting data from.
 * Once all the 5 lines are filler, save and close the file, then restart the MTPL-Listener service.
 
