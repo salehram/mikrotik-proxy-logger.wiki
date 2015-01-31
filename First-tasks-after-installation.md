@@ -6,7 +6,7 @@
 * Configure the application to connect to the database we created.
 * Build the database tables (this can be done from inside the application by going to **Setup** -> **Database server** -> **Build tables**.
 
-### Information on how to create the database:**
+### Information on how to create the database:
 
 In order to create the database, please follow these steps:
 
@@ -18,7 +18,7 @@ In order to create the database, please follow these steps:
 
 *For more information about how to create a SQL database, please check this link: <https://technet.microsoft.com/en-us/library/ms186312%28v=sql.110%29.aspx>*
 
-### Information to setup the application to connect to the database we created:**
+### Information to setup the application to connect to the database we created:
 
 There are two ways to achieve this task, the first one is using the built in tool to search and put the SQL server information, which can be accessed from inside the application by going to **Setup** -> **Database server**.
 
@@ -33,4 +33,5 @@ The second method is by manually creating the configuration file, through the fo
     * The SQL database name, the default name should be “mtpldb“.
     * The user name who has access to the database server and the database itself.
     * The password of the user name.
+    * The IP address of the Mikrotik router which we will pull the accounting data from.
 * Once all the 5 lines are filled, save and close the file, then restart the MTPL-Listener service.
