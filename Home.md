@@ -11,7 +11,7 @@ VIDEO: How to install service and GUI on one system (STILL TO COME)
 
 ### Post-Installation tasks  
 [Important notes before starting the application for the first time](https://github.com/salehram/mikrotik-proxy-logger/wiki/Important-notes-before-starting-the-application-for-the-first-time)  
-[First tasks after installation](https://github.com/salehram/mikrotik-proxy-logger/wiki/First-tasks-after-installation)
-[Mikrotik side configuration guide]  
+[First tasks after installation](https://github.com/salehram/mikrotik-proxy-logger/wiki/First-tasks-after-installation)  
+[Mikrotik side configuration guide]
 [Standalone service configuration guide](https://github.com/salehram/mikrotik-proxy-logger/wiki/Standalone-service-configuration-guide)  
 [Tips for better service troubleshooting]  
