@@ -7,7 +7,7 @@ Should be installed if you are on Windows 7 or later, but just in-case, here is 
 * **Microsoft Chart Controls for Microsoft .NET Framework 3.5**
 Official download link: <https://www.microsoft.com/en-us/download/details.aspx?id=14422>
 
-**It is recommended that you install .NET Framework 4.0 or later, because the chart controls will be built-in already (download: [web installer](https://www.microsoft.com/en-us/download/details.aspx?id=14422) - [standalone installer](https://www.microsoft.com/en-us/download/details.aspx?id=17718)**
+It is recommended that you install .NET Framework 4.0 or later, because the chart controls will be built-in already (download: [web installer](https://www.microsoft.com/en-us/download/details.aspx?id=14422) - [standalone installer](https://www.microsoft.com/en-us/download/details.aspx?id=17718)
 
 **The application was tested on (so far):**
 
