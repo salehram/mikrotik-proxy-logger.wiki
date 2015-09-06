@@ -11,6 +11,7 @@ It is recommended that you install .NET Framework 4.0 or later, because the char
 
 **The application was tested on (so far):**
 
+* Windows 10
 * Windows 8.1
 * Windows 7
 
