@@ -1,6 +1,6 @@
 Configuration needed on Mikroitk side are 3 parts:  
-1. Enabling accounting
-2. Enable web-proxy
+1. Enabling accounting  
+2. Enable web-proxy  
 3. Enable logging  
 
 # Enable Accounting
