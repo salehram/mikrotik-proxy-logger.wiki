@@ -1,4 +1,8 @@
-Configuration needed on Mikroitk side are 2 parts:
+Configuration needed on Mikroitk side are 3 parts:  
+1. Enabling accounting
+2. Enable web-proxy
+3. Enable logging  
+
 # Enable Accounting
 This is a required configuration because the listener service will try to contact the Mikrotik and take the accounting data form it, so accounting access should be enabled.
 
