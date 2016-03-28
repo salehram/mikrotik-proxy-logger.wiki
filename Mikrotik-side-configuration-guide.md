@@ -29,6 +29,7 @@ To enable the logging, we need to first have the following requirements met:
 2. By default the Mikrotik will send the data on UDP port 514, we need to make sure that this port is open in the target machine's firewall.
 
 Once the above requirements are checked, we can enable the logging using the following commands (assuming the IP of the target machine you have is 192.168.1.10):  
+
 `/system logging action add name=sentToMTPLService remote=192.168.1.10 remote-port=514 target=remote`  
 `/system logging add action=sentToMTPLService topics=web-proxy,!debug`  
 
